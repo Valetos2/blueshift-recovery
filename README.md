@@ -33,3 +33,9 @@ The website is hosted separately on valet2.com. This repository is intended for 
 [`tools/recovery_core.py`](tools/recovery_core.py) contains the v1 sample voting and concealment-detection core and the v8-style local residual repair function. It is an initial source release, not yet a complete end-to-end reconstruction pipeline. The donor alignment and full historical build scripts are not included in this repository at this stage.
 
 Python dependencies: NumPy, SciPy, Numba.
+
+## Engineering handover
+
+- [Detailed research and implementation record](docs/RECOVERY_RESEARCH.md) — algorithms, numerical parameters, experiments, negative results, provenance, v1–v8 history, checksums and roadmap.
+- [Exact v8 repair windows](docs/v8_repair_windows.csv) — zero-based frame intervals in processing order.
+- [Maintainer and AI-agent instructions](AGENTS.md) — read before extending the project.
