@@ -27,3 +27,9 @@ Music and performance: Splashdown (Adam Buhler, Melissa Kaplan, Kasson Crooker).
 The MIT license applies only to original software and its associated technical documentation contributed to this repository. It does **not** license the music, masters, original rips, reconstructed recordings, encoded audio payloads, third-party artwork or logos. These remain subject to their respective rights holders. No audio redistribution permission is granted.
 
 The website is hosted separately on valet2.com. This repository is intended for code and technical documentation, not the copyrighted audio dataset.
+
+## Source status
+
+[`tools/recovery_core.py`](tools/recovery_core.py) contains the v1 sample voting and concealment-detection core and the v8-style local residual repair function. It is an initial source release, not yet a complete end-to-end reconstruction pipeline. The donor alignment and full historical build scripts are not included in this repository at this stage.
+
+Python dependencies: NumPy, SciPy, Numba.
