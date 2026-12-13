@@ -3,7 +3,7 @@
 **A twelve-year journey to restore a unique version of Splashdown's “A Charming Spell” from a physically damaged 1999 Capitol Records reference CD-R.**
 
 - [Interactive atlas and recovery story (RU / EN)](https://valet2.com/blueshift/)
-- [Microscope video](https://youtu.be/NiCuRByg-Dw)
+- [Microscope video](https://youtu.be/0MLJmxTKcqQ)
 
 The disc was acquired on eBay in 2014. Around 150 ripping attempts across dozens of optical drives were retained. Forty-nine “good” rips without obvious dropouts, produced by three physical drives, were selected for sample-level analysis. Two alternate masters were used to reconstruct unresolved gaps. The final listening restoration is v8, approved by the disc owner in December 2026.
 
